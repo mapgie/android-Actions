@@ -99,7 +99,7 @@ jobs:
     needs: prepare
     permissions:
       contents: write
-    uses: mapgie/android-Actions/.github/workflows/android-build-release.yml@dd00edf5b4eb8c148dc3a7e3945cd773dbf66e7b
+    uses: mapgie/android-Actions/.github/workflows/android-build-release.yml@4d45f19361162c59266cd89ed7ebe8dc48dc80a3
     with:
       app-name: ${{ inputs.app-name }}
       ref: ${{ needs.prepare.outputs.sha }}
