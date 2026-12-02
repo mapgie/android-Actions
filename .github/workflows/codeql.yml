@@ -32,7 +32,7 @@ jobs:
           languages: java-kotlin
           config-file: ${{ inputs.codeql-config-path }}
 
-      - uses: mapgie/android-Actions/.github/actions/setup-gradle-env@1a6f42d3abb98e085e01ec0803a74e0902b55ff3 # v1
+      - uses: mapgie/android-Actions/.github/actions/setup-gradle-env@61cc6d71c33cc45f38d051adf079bc8c499af2f5 # v1
         with:
           checkout: 'false'
           gradle-version: ${{ inputs.gradle-version }}
